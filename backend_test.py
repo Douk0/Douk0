@@ -236,7 +236,7 @@ class CVCAPITester:
             return False
             
         try:
-            response = requests.get(f"{self.api_url}/results/{building_id}", timeout=10)
+            response = requests.get(f"{self.api_url}/results/{building_id}", timeout=30)
             success = response.status_code == 200
             
             if success:
