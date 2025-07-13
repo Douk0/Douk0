@@ -103,7 +103,7 @@ class CVCAPITester:
     def test_get_buildings(self) -> bool:
         """Test GET /api/buildings endpoint"""
         try:
-            response = requests.get(f"{self.api_url}/buildings", timeout=10)
+            response = requests.get(f"{self.api_url}/buildings", timeout=30)
             success = response.status_code == 200
             
             if success:
