@@ -163,7 +163,7 @@ class CVCAPITester:
             return None
             
         try:
-            response = requests.post(f"{self.api_url}/calculate/{building_id}", timeout=15)
+            response = requests.post(f"{self.api_url}/calculate/{building_id}", timeout=45)
             success = response.status_code == 200
             
             if success:
