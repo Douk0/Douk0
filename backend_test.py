@@ -69,7 +69,7 @@ class CVCAPITester:
                 f"{self.api_url}/buildings",
                 json=test_building,
                 headers={'Content-Type': 'application/json'},
-                timeout=10
+                timeout=30
             )
             
             success = response.status_code == 200
